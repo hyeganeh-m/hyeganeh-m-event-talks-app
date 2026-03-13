@@ -1,0 +1,22 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.accordion-button:not(.collapsed) {
+    color: #fff;
+    background-color: #0d6efd;
+}
+
+.talk-time {
+    font-weight: bold;
+    color: #555;
+}
+
+.talk-speakers {
+    font-style: italic;
+    color: #777;
+}
+
+.talk-categories span {
+    margin-right: 5px;
+}

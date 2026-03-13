@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Alice Johnson"],
+    "categories": ["JavaScript", "Web Development", "Frontend"],
+    "description": "A deep dive into the evolving landscape of JavaScript frameworks, comparing the latest trends and features in React, Vue, and Angular."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Bob Williams", "Charlie Brown"],
+    "categories": ["Node.js", "Backend", "API"],
+    "description": "Learn the best practices for designing and building RESTful APIs that are scalable, maintainable, and secure using Node.js and Express."
+  },
+  {
+    "title": "Mastering CSS Grid and Flexbox",
+    "speakers": ["Diana Prince"],
+    "categories": ["CSS", "Frontend", "Web Design"],
+    "description": "Unlock the power of modern CSS layouts. This talk will cover advanced techniques for creating complex and responsive designs with Flexbox and Grid."
+  },
+  {
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["Eve Adams", "Frank White"],
+    "categories": ["Python", "Machine Learning", "Data Science"],
+    "description": "An introductory session for developers looking to get started with machine learning. We will cover the basic concepts and build a simple model using Python."
+  },
+  {
+    "title": "DevOps for Dummies: CI/CD Pipelines",
+    "speakers": ["Grace Hopper"],
+    "categories": ["DevOps", "CI/CD", "Automation"],
+    "description": "A beginner-friendly guide to setting up a continuous integration and continuous deployment (CI/CD) pipeline for your web applications."
+  },
+  {
+    "title": "The Art of Debugging",
+    "speakers": ["Heidi-Marie"],
+    "categories": ["Debugging", "Developer Tools", "Productivity"],
+    "description": "Learn effective debugging strategies and how to use browser developer tools to quickly find and fix bugs in your code."
+  }
+]

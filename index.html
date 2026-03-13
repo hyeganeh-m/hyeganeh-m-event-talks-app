@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Talks Today</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4">Tech Talks Today</h1>
+            <p class="lead">A one-day conference for the tech community</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section id="search-section" class="mb-4">
+            <div class="row">
+                <div class="col-md-6 offset-md-3">
+                    <input type="text" id="searchInput" class="form-control" placeholder="Search by category (e.g., JavaScript, Python)...">
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule-section">
+            <div id="schedule" class="accordion">
+                <!-- Schedule will be generated here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-light text-center py-3 mt-5">
+        <p>&copy; 2026 Tech Talks Today</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
